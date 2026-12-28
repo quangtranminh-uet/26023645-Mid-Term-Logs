@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-c223w99o\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7ufe9hgh\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nq6i9myf\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-opvg9ofg\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-mp4kjhrn\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-wbw3nygj\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qtsmsxqa\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-8hzv4qm7\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3q9wz868\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ysnmo34t\main.py", line 2, in <module>
+    x = int(input(2))
+            ~~~~~^^^
+EOFError: EOF when reading a line

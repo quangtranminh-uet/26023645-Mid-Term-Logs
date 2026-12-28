@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6ogmedxx\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '0 0'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-zdriml8b\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '0 0'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-yd4flyup\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '1 1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-d6bi2b6x\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '0.5 0'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-h15bywre\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '1.5 1'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-9zt_1asj\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '1.5 2.5'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7l6fcy1l\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '0 0'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2_jy437i\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '-3.5 -4.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dmj9k9qi\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '15 11'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jq7fa1bm\main.py", line 1, in <module>
+    a, b = float(input(0))
+           ~~~~~^^^^^^^^^^
+ValueError: could not convert string to float: '1.5 1'

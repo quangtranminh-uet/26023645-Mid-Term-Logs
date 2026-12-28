@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2wgi_tu5\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1caumylb\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hcrman3h\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dh0ylvp8\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6mt9htpq\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-aoivkeb9\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-o_4yrjld\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-s8z5_jk8\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1mm7j7rb\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-i_119uo7\main.py", line 5
+    print(A(x1, y1) nam tren duong tron)
+          ^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

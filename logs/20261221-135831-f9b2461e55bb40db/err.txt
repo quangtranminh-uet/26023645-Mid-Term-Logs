@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-z593gyqy\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-z__jou00\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-euw64orj\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-uz82byok\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-4y14oppt\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qk3hmd22\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-vl65sqkr\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-wl4fgwb4\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-txu37nkh\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jsz0w3z7\main.py", line 2, in <module>
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y == n:
+                                                              ^
+NameError: name 'x' is not defined

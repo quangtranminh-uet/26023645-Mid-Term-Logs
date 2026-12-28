@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-75mbykl4\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-94r6yroh\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_y5s_gta\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-5lgzeeh7\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-kugw397e\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-l4rrn6y8\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-5gg2ijag\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-i8x1km96\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-bvvob8gk\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-q850ekr1\main.py", line 12
+    print(f"A({x1:.2f}",{y1:.2f}) {tt})
+                             ^
+SyntaxError: invalid decimal literal

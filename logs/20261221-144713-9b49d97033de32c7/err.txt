@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-pnpdtnh9\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ex_qft29\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-bmfrwfpn\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-z87cuu0o\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-plsep760\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-y2ahi9_l\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qqe6tke_\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-spq751bh\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6ma0ac0t\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2mv2oa5c\main.py", line 1, in <module>
+    a, b = float(input(0, 0))
+                 ~~~~~^^^^^^
+TypeError: input expected at most 1 argument, got 2

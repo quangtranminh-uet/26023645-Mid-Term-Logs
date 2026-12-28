@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0mj7xn8c\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ld0wj0yu\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-edauklyy\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1tyut5lz\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n7p6v4r3\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-myk6aosz\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-oqm7ii3x\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-l81uemtx\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-w1eayurt\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xwo9kq40\main.py", line 13, in <module>
+    target = int(input())
+                 ~~~~~^^
+EOFError: EOF when reading a line

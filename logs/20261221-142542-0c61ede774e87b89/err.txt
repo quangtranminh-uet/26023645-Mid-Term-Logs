@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-p1dp9ku8\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-smavzpcn\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_0upsdbn\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ttqtnt0d\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-odhfxiro\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-l1g94inm\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3ujr2l3z\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-phfuqxoc\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-5ruzfzvq\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-yd7v_tng\main.py", line 6
+    elif: (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+        ^
+SyntaxError: invalid syntax

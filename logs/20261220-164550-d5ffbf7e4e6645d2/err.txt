@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6sl1e36m\main.py", line 3
+    print("Khong phai tam giac")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-pt7dj5wj\main.py", line 3
+    print("Khong phai tam giac")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-osifz6bv\main.py", line 3
+    print("Khong phai tam giac")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-mryziv3h\main.py", line 3
+    print("Khong phai tam giac")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1x2du6lq\main.py", line 3
+    print("Khong phai tam giac")
+    ^^^^^
+IndentationError: expected an indented block after 'if' statement on line 2

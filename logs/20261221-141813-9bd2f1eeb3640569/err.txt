@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-kxk8lg_0\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-d0fuft_5\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ienexxhe\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ggqkooyj\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ystwncvk\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-imdpaf51\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-shywgq43\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-rt9_xyty\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-b3l_c2pb\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2ygxxo9y\main.py", line 2
+    if 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and exit(x, y) 2 * x + k * y ==n:
+                                                                     ^
+SyntaxError: invalid syntax

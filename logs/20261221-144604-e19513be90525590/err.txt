@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-r5hw2ydi\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '0 0'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jxoonfx3\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '0 0'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-58z9_xfg\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '1 1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-au6i2oan\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '0.5 0'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-kmqpt8nk\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '1.5 1'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ms_km_6_\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '1.5 2.5'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3zzrpswy\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '0 0'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-invh68ba\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '-3.5 -4.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-_jlrxecm\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '15 11'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n8ud9qbs\main.py", line 2, in <module>
+    R = float(input())
+ValueError: could not convert string to float: '1.5 1'

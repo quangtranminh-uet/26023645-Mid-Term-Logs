@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-9o7d9j3z\main.py", line 1, in <module>
+    a1, b1, c1, a2, b2, a3 = map(int(), input().split())
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-rf0qj25v\main.py", line 1, in <module>
+    a1, b1, c1, a2, b2, a3 = map(int(), input().split())
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2cjxmfgk\main.py", line 1, in <module>
+    a1, b1, c1, a2, b2, a3 = map(int(), input().split())
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-p2kmtdx5\main.py", line 1, in <module>
+    a1, b1, c1, a2, b2, a3 = map(int(), input().split())
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-kn36bniu\main.py", line 1, in <module>
+    a1, b1, c1, a2, b2, a3 = map(int(), input().split())
+    ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not callable

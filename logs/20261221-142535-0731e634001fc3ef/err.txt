@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-itf8cr_u\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-72stfx2c\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-uoowfmdm\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qs5rqf50\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-llslirye\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jaed8y1n\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-cl2h_1ay\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-e8mzkyu9\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-k55y1oav\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-atjl6bgr\main.py", line 6
+    elif (((x1 - x0) ** 2 + (y1 -y0) ** 2) ** 1/2) <= R
+                                                       ^
+SyntaxError: expected ':'

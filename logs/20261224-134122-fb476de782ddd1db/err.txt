@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0jpj0ehd\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-n1c_8cwb\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-40cxvi_8\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-wjiru337\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-tsdn67mo\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nygvrws4\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-mivijpns\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xjn8452_\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-m1llb_br\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qi6pcvan\main.py", line 12
+    print(f"A({x1:.2f}", {y1:.2f}) {tt})
+                              ^
+SyntaxError: invalid decimal literal

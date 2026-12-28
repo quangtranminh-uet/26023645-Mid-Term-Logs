@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-87cz7064\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ey5eybde\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1et_6i3z\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-eiazm_zk\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-rlmkiqsf\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dgp6x0tz\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-bmt5xhnh\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gjdnd47i\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3be_qrl3\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-a6ze2xi9\main.py", line 2
+    if 1 <= k <= n <= 10 ** 18 and k != 2 and 2 * x + k * y = n:
+                                                            ^
+SyntaxError: invalid syntax

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nbffsc_n\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-sjj2fmvz\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0ip_slfd\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-eh5fjj01\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lgefwosj\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-73609dff\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1enzwt_a\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-yqqk0247\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-u7440p50\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-4o6g8qvy\main.py", line 1, in <module>
+    n, k, x, y = map(int, input(). split())
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)

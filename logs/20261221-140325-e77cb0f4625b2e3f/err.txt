@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jp6rie57\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-jtvjff1x\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-h0qihbz9\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-lz7tc76q\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-8h1dji9h\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-9tyww715\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6yfqqpky\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qbm2f48k\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-9d4r0hji\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0m7cg0xe\main.py", line 6
+    else 1 <= k and k <= n and n <= 10 ** 18 and k != 2 and 2 * x + k * y != n:
+         ^
+SyntaxError: expected ':'

@@ -1,0 +1,80 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-q76emw5g\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nabzecpt\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1_qw0ipc\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-mex7cz1o\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1sf33jj9\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0brjr1u6\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-ak2n8c1h\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-24xdc2j_\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-gjnp80ef\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-x24r1588\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-pr7n87qj\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dwm216a5\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #13 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-h03qgn_f\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #14 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-q6fwkoro\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #15 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-szfb7r2g\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #16 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-awotm71n\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #17 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-6ospz20u\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #18 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-2l96ounp\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #19 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-qzuky1ay\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent
+=== #20 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-j1h6fbg_\main.py", line 7
+    print("NO")
+IndentationError: unexpected indent

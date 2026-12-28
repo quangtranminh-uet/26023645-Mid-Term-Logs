@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7zov95l4\main.py", line 2, in <module>
+    nums = [float(x) if "." in x else int(x for x in re.findall())]
+                               ^
+NameError: name 'x' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hejf79ka\main.py", line 2, in <module>
+    nums = [float(x) if "." in x else int(x for x in re.findall())]
+                               ^
+NameError: name 'x' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-1vk8r_3i\main.py", line 2, in <module>
+    nums = [float(x) if "." in x else int(x for x in re.findall())]
+                               ^
+NameError: name 'x' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-3d37xbtw\main.py", line 2, in <module>
+    nums = [float(x) if "." in x else int(x for x in re.findall())]
+                               ^
+NameError: name 'x' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\quang\AppData\Local\Temp\py-run-tehnziej\main.py", line 2, in <module>
+    nums = [float(x) if "." in x else int(x for x in re.findall())]
+                               ^
+NameError: name 'x' is not defined

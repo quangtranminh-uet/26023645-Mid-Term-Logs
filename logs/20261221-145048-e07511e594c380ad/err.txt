@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-7chb0dft\main.py", line 1
+    def hamming_distance(x: int, y: int) -> int
+                                               ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-hssrik6z\main.py", line 1
+    def hamming_distance(x: int, y: int) -> int
+                                               ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-dwwbbbwo\main.py", line 1
+    def hamming_distance(x: int, y: int) -> int
+                                               ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-378a5v71\main.py", line 1
+    def hamming_distance(x: int, y: int) -> int
+                                               ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-cnazqfvt\main.py", line 1
+    def hamming_distance(x: int, y: int) -> int
+                                               ^
+SyntaxError: expected ':'

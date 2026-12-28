@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-xa2dvi3z\main.py", line 1
+    N = evalinput())
+                   ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-nqjs411l\main.py", line 1
+    N = evalinput())
+                   ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-0nzict7y\main.py", line 1
+    N = evalinput())
+                   ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-affcqv0z\main.py", line 1
+    N = evalinput())
+                   ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\quang\AppData\Local\Temp\py-run-mflcsl9_\main.py", line 1
+    N = evalinput())
+                   ^
+SyntaxError: unmatched ')'
